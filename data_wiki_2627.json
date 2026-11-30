@@ -7228,7 +7228,7 @@
 				],
 				"boner": [
 					58869,
-					336
+					337
 				],
 				"smooth_brain": [
 					4313924,
@@ -7244,7 +7244,7 @@
 				],
 				"most_defcon": [
 					87028,
-					91
+					93
 				],
 				"least_defcon": [
 					2080108,
@@ -7827,10 +7827,10 @@
 				],
 				[
 					480,
-					7674797,
+					2564898,
 					false,
 					13,
-					12.580645161290324
+					12.440860215053764
 				],
 				[
 					502,
@@ -7875,11 +7875,11 @@
 				],
 				"rocket": [
 					7674797,
-					17
+					16
 				],
 				"flushed": [
 					747210,
-					-10
+					-13
 				],
 				"boner": [
 					58869,
@@ -8008,7 +8008,7 @@
 					],
 					[
 						40,
-						0.6595744680851063,
+						0.6702127659574468,
 						2
 					],
 					[
@@ -8050,7 +8050,7 @@
 					],
 					[
 						346,
-						0.23404255319148937,
+						0.24468085106382978,
 						7
 					]
 				],
@@ -8058,17 +8058,17 @@
 					{
 						"shortteam": "MCI",
 						"position": "Attack",
-						"multiplier": 1.3085106382978724,
+						"multiplier": 1.3191489361702127,
 						"kit_path": "../kits/Man City.png",
-						"points": 5.837398373983739,
+						"points": 5.790322580645161,
 						"started": true
 					},
 					{
 						"shortteam": "ARS",
 						"position": "Defence",
-						"multiplier": 1.2553191489361701,
+						"multiplier": 1.2659574468085106,
 						"kit_path": "../kits/Arsenal.png",
-						"points": 0.788135593220339,
+						"points": 0.7815126050420168,
 						"started": true
 					},
 					{
@@ -8082,9 +8082,9 @@
 					{
 						"shortteam": "CHE",
 						"position": "Attack",
-						"multiplier": 1.0638297872340425,
+						"multiplier": 1.0957446808510638,
 						"kit_path": "../kits/Chelsea.png",
-						"points": 2.06,
+						"points": 2.0194174757281553,
 						"started": true
 					},
 					{
@@ -8138,9 +8138,9 @@
 					{
 						"shortteam": "LEE",
 						"position": "Attack",
-						"multiplier": 0.3617021276595745,
+						"multiplier": 0.3723404255319149,
 						"kit_path": "../kits/Leeds.png",
-						"points": 4.794117647058823,
+						"points": 4.857142857142857,
 						"started": true
 					},
 					{
@@ -8193,6 +8193,14 @@
 					},
 					{
 						"shortteam": "BRE",
+						"position": "Attack",
+						"multiplier": 0.11702127659574468,
+						"kit_path": "../kits/Brentford.png",
+						"points": 5.181818181818182,
+						"started": true
+					},
+					{
+						"shortteam": "BRE",
 						"position": "Defence",
 						"multiplier": 0.11702127659574468,
 						"kit_path": "../kits/Brentford.png",
@@ -8205,14 +8213,6 @@
 						"multiplier": 0.11702127659574468,
 						"kit_path": "../kits/Everton.png",
 						"points": 4.545454545454546,
-						"started": true
-					},
-					{
-						"shortteam": "BRE",
-						"position": "Attack",
-						"multiplier": 0.10638297872340426,
-						"kit_path": "../kits/Brentford.png",
-						"points": 5.4,
 						"started": true
 					},
 					{
@@ -8248,19 +8248,19 @@
 						"started": true
 					},
 					{
+						"shortteam": "NFO",
+						"position": "Attack",
+						"multiplier": 0.06382978723404255,
+						"kit_path": "../kits/Nott'm Forest.png",
+						"points": 13.0,
+						"started": true
+					},
+					{
 						"shortteam": "NEW",
 						"position": "Defence",
 						"multiplier": 0.05319148936170213,
 						"kit_path": "../kits/Newcastle.png",
 						"points": 10.0,
-						"started": true
-					},
-					{
-						"shortteam": "NFO",
-						"position": "Attack",
-						"multiplier": 0.05319148936170213,
-						"kit_path": "../kits/Nott'm Forest.png",
-						"points": 13.0,
 						"started": true
 					},
 					{
@@ -8313,14 +8313,6 @@
 					},
 					{
 						"shortteam": "SUN",
-						"position": "Attack",
-						"multiplier": 0.02127659574468085,
-						"kit_path": "../kits/Sunderland.png",
-						"points": 0.5,
-						"started": true
-					},
-					{
-						"shortteam": "SUN",
 						"position": "Defence",
 						"multiplier": 0.02127659574468085,
 						"kit_path": "../kits/Sunderland.png",
@@ -8366,6 +8358,14 @@
 						"kit_path": "../kits/Fulham.png",
 						"points": 3.0,
 						"started": true
+					},
+					{
+						"shortteam": "SUN",
+						"position": "Attack",
+						"multiplier": 0.010638297872340425,
+						"kit_path": "../kits/Sunderland.png",
+						"points": 1.0,
+						"started": true
 					}
 				]
 			},
@@ -8401,9 +8401,9 @@
 				"261547": 28,
 				"341516": 29,
 				"227730": 0,
-				"1506655": 31,
-				"234823": 32,
-				"1932351": 33,
+				"1932351": 31,
+				"1506655": 32,
+				"234823": 33,
 				"5419895": 34,
 				"105074": 35,
 				"816585": 36,
@@ -8414,14 +8414,14 @@
 				"5039691": 0,
 				"283547": 42,
 				"6124937": 43,
-				"3431151": 44,
-				"5735592": 45,
-				"3106861": 46,
+				"3106861": 44,
+				"3431151": 45,
+				"5735592": 46,
 				"4510786": 47,
 				"1591980": 48,
-				"5632970": 49,
-				"6966224": 50,
-				"1810526": 51,
+				"1810526": 49,
+				"5632970": 50,
+				"6966224": 51,
 				"4325196": 52,
 				"3541909": 53,
 				"2836146": 54,
@@ -8432,14 +8432,14 @@
 				"5341690": 59,
 				"2477002": 60,
 				"1617165": 61,
-				"8476467": 62,
-				"7768614": 63,
-				"747210": 64,
-				"1670325": 65,
-				"6376501": 66,
-				"3670767": 67,
-				"138773": 68,
-				"2564898": 69,
+				"6376501": 62,
+				"8476467": 63,
+				"2564898": 64,
+				"7768614": 65,
+				"747210": 66,
+				"1670325": 67,
+				"3670767": 68,
+				"138773": 69,
 				"1093046": 70,
 				"806554": 71,
 				"1481733": 72,
@@ -12934,11 +12934,11 @@
 					13
 				],
 				"rocket": [
-					3712490,
+					341516,
 					0
 				],
 				"flushed": [
-					5039691,
+					864565,
 					0
 				],
 				"boner": [
@@ -13228,5 +13228,5 @@
 			}
 		}
 	},
-	"timestamp": "2026-11-30 03:56:34"
+	"timestamp": "2026-11-30 17:17:39"
 }
