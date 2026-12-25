@@ -52,11 +52,11 @@ force_go_graphs = True  # force update of Assets graph
 require_final = False
 
 # gamestate options (to be automated)
-halfway_awards = False  # generate half-season / christmas awards
+halfway_awards = True  # generate half-season / christmas awards
 season_awards = False  # generate full-season awards
 cup_active = False  # activate the cup
 
-christmas_gw = 17
+christmas_gw = 16
 
 if "--push" in argv:
     run_push_changes = True
@@ -330,7 +330,7 @@ def main():
     create_teampage(api, leagues)
 
     if halfway_awards:
-        # create_christmaspage(leagues)
+        create_christmaspage(leagues)
         pass
 
     if season_awards:
@@ -3663,12 +3663,12 @@ def create_christmaspage(leagues):
     mrich.debug("create_christmaspage()")
 
     # title = f"Christmas Review"
-    title = f"The RBS Diamond Invitational / Tesco Bean Value Toilet League"
+    # title = f"Tesco Bean Value Toilet League"
 
     html_buffer = ""
 
-    html_buffer += '<div class="w3-center" style="padding-bottom:0px">\n'
-    html_buffer += floating_subtitle(title)
+    # html_buffer += '<div class="w3-center" style="padding-bottom:0px">\n'
+    # html_buffer += floating_subtitle(title)
     # html_buffer += f"<h2>{title}</h2>\n"
     # html_buffer += f'<img class="w3-image" src="../images/christmas2024.png" alt="Banner" width="1320" height="702">\n'
     html_buffer += "</div>\n"
@@ -3678,7 +3678,7 @@ def create_christmaspage(leagues):
 
     html_buffer += '<div class="w3-bar w3-black">\n'
 
-    for i, league in enumerate(reversed(leagues[:2])):
+    for i, league in enumerate(reversed(leagues[:1])):
 
         if i == 0:
             html_buffer += f'<button class="w3-bar-item w3-button w3-mobile tablink w3-red" onclick="openLeague(event,{league.id})">{league.name}</button>\n'
@@ -3687,7 +3687,7 @@ def create_christmaspage(leagues):
 
     html_buffer += "</div>\n"
 
-    for i, league in enumerate(reversed(leagues[:2])):
+    for i, league in enumerate(reversed(leagues[:1])):
 
         if i == 0:
             html_buffer += f'<div id="{league.id}" class="w3-container league">\n'
@@ -3767,7 +3767,7 @@ def create_christmaspage(leagues):
     html_page(
         f"html/christmas.html",
         None,
-        title="2025 Christmas Review",
+        title="2026 Christmas Review",
         gw=api._current_gw,
         html=html_buffer,
         bar_html=navbar,
