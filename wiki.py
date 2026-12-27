@@ -52,7 +52,7 @@ force_go_graphs = True  # force update of Assets graph
 require_final = False
 
 # gamestate options (to be automated)
-halfway_awards = True  # generate half-season / christmas awards
+halfway_awards = False  # generate half-season / christmas awards
 season_awards = False  # generate full-season awards
 cup_active = False  # activate the cup
 
